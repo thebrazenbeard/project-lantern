@@ -13,6 +13,8 @@ from .fixture import apply_fixture
 from .store import ConflictError, LanternError, LanternStore, ValidationError
 
 
+import utils.transport
+import utils.session
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="lantern")
     parser.add_argument("--project", default=".lantern")
